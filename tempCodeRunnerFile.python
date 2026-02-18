@@ -1,0 +1,9 @@
+class student:
+     def __init__(self, fullname, age, grade):
+         self.fullname = fullname
+         self.age = age
+         self.grade = grade
+s1=student("John Doe", 20, "A")
+print(s1.fullname)
+print(s1.age)
+print(s1.grade)
